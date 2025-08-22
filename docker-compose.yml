@@ -1,0 +1,14 @@
+version: "3.8"
+services:
+  proxy:
+    build: .
+    environment:
+      - OPENAI_API_BASE=https://api.openai.com/v1
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - AUDIT_LOG_PATH=/data/audit/audit.jsonl
+      - SIGNER_ID=dev-signer-001
+      - DEV_ED25519_KEY_PATH=/data/keys/dev_ed25519.key
+    volumes:
+      - ./data:/data
+    ports:
+      - "8080:8080"

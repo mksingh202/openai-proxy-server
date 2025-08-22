@@ -1,0 +1,18 @@
+{
+  "created_ts": 1755886100974,
+  "signer_id": "dev-signer-001",
+  "files": [
+    {
+      "path": "docs/README.md",
+      "sha256": "c81a378a4a4da5fbba1b1ba69e472d63639dd44b9f098f72f8dabb232ea72557"
+    },
+    {
+      "path": "audit/audit.jsonl",
+      "sha256": "3eda6a2b73336da9bcc9d3de3cf68c4ce3abcd379fdf98f0c23d06fa69482e1d"
+    },
+    {
+      "path": "repro/inference_replay.py",
+      "sha256": "9a5eb790ec71b626f4a7209beba3914823fc31983bd284ce37a58f5ae390541a"
+    }
+  ]
+}
